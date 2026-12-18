@@ -10,7 +10,7 @@
 | Project | Engineering focus | Repository |
 |---|---|---|
 | **Self-Balancing Robot** | Arduino Uno, MPU6050 DMP sensor fusion, PID control, L298N motor driver and SolidWorks mechanical design | [Project repository](https://github.com/Marwane-Haddane/self-balancing-robot) — publication pending |
-| **Dobot Magician — AI Desktop App (AIRA)** | AI portrait generation, SVG plotting, 3D digital twin and guarded robotic arm control | [Source and documentation](https://github.com/Marwane-Haddane/dobot-ai-desktop-app) |
+| **Dobot Magician — AI Desktop App ** | AI portrait generation, SVG plotting, 3D digital twin and guarded robotic arm control | [Source and documentation](https://github.com/Marwane-Haddane/dobot-ai-desktop-app) |
 
 ### Self-Balancing Robot
 
