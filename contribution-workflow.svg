@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 175" width="960" height="175" role="img" aria-label="GitHub Contribution Workflow">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .wflow { stroke: #059669; stroke-width: 2; fill: none; stroke-dasharray: 6 5; animation: wf 1.4s linear infinite; }
+      @keyframes wf { to { stroke-dashoffset: -22; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="173" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="28" y="34" class="sans" font-size="15" font-weight="700" fill="#0F172A">Contribution Workflow</text>
+  <text x="932" y="34" text-anchor="end" class="mono" font-size="11" fill="#64748B">Fork → Clone → Branch → Develop → PR → Merge</text>
+
+  <line x1="80" y1="98" x2="880" y2="98" stroke="#E2E8F0" stroke-width="2"/>
+  <line x1="80" y1="98" x2="880" y2="98" class="wflow"/>
+
+  <g transform="translate(26, 56)" class="sans">
+    <rect x="0" y="10" width="136" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="68" y="34" text-anchor="middle" font-size="12" font-weight="700" fill="#0369A1">1. Fork</text>
+    <text x="68" y="53" text-anchor="middle" font-size="10.5" fill="#475569">Copy to GitHub</text>
+
+    <rect x="154" y="10" width="136" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="222" y="34" text-anchor="middle" font-size="12" font-weight="700" fill="#0369A1">2. Clone</text>
+    <text x="222" y="53" text-anchor="middle" font-size="10.5" fill="#475569">git clone locally</text>
+
+    <rect x="308" y="10" width="136" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="376" y="34" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">3. Branch</text>
+    <text x="376" y="53" text-anchor="middle" font-size="10.5" fill="#475569">feat/my-project</text>
+
+    <rect x="462" y="10" width="136" height="62" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="530" y="34" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">4. Develop</text>
+    <text x="530" y="53" text-anchor="middle" font-size="10.5" fill="#475569">Code + README</text>
+
+    <rect x="616" y="10" width="136" height="62" rx="8" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.2"/>
+    <text x="684" y="34" text-anchor="middle" font-size="12" font-weight="700" fill="#0369A1">5. Open PR</text>
+    <text x="684" y="53" text-anchor="middle" font-size="10.5" fill="#475569">Use PR template</text>
+
+    <rect x="770" y="10" width="136" height="62" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5"/>
+    <text x="838" y="34" text-anchor="middle" font-size="12" font-weight="700" fill="#047857">6. Merge</text>
+    <text x="838" y="53" text-anchor="middle" font-size="10.5" fill="#065F46">Review &amp; ship</text>
+  </g>
+</svg>
